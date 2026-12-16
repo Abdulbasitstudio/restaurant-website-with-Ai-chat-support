@@ -1,0 +1,150 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.55 'Public Sans Variable',system-ui,sans-serif;background:#fff;color:#17202a}
+a{color:inherit;text-underline-offset:3px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}button:disabled{cursor:default;opacity:.5}
+:focus-visible{outline:3px solid var(--accent,#2456d6);outline-offset:2px}
+
+
+.restaurant{--bg:#3a1230;--ink:#fbe9e4;--accent:#f2a81d;--panel:#4d1c42;--display:'Fraunces Variable';--text:'Karla Variable';--r:999px}
+
+.site{min-height:100vh;background:var(--bg);color:var(--ink);font-family:var(--text),sans-serif;display:flex;flex-direction:column}
+.site nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:20px max(24px,calc(50% - 530px))}
+.site nav span{display:flex;gap:20px}
+.brand{font:700 1.3rem var(--display),serif;text-decoration:none}
+.site main{flex:1;width:100%;max-width:1108px;margin:auto;padding:24px 24px 110px}
+.site footer{padding:24px;text-align:center;font-size:.85rem}
+.site h1,.site h2,.site h3{font-family:var(--display),serif;line-height:1.15}
+.hero{padding:40px 0 48px}
+.hero h1{font-size:clamp(2.3rem,6.5vw,4.6rem);max-width:15ch;letter-spacing:-.02em}
+.hero p{margin-top:18px;max-width:52ch;font-size:1.15rem}
+.note{font-size:.9rem;margin:16px 0}
+
+.budget{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:18px 0;border-block:2px solid var(--ink)}
+.budget input{flex:1;min-width:200px;accent-color:var(--accent)}
+.budget output{font-weight:700;min-width:4.5ch}
+.flats article{display:grid;grid-template-columns:260px 1fr auto;gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid #14332b44}
+.rent{display:flex;flex-direction:column;text-align:right;font-size:.9rem}
+.rent strong{font:700 2.2rem var(--display),serif;color:var(--accent)}
+
+.avoid{border:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.avoid legend{width:100%;text-align:center;margin-bottom:10px}
+.avoid label{border:1px solid var(--accent);border-radius:99px;padding:6px 16px;display:flex;gap:8px;text-transform:capitalize}
+.avoid input{accent-color:var(--accent)}
+.restaurant .note{text-align:center}
+.menu{columns:2 360px;column-gap:56px;margin-top:40px}
+.menu section{break-inside:avoid;margin-bottom:40px}
+.menu h2{color:var(--accent);font-weight:400;font-size:1.9rem;margin-bottom:8px}
+.dish{padding:10px 0}
+.dish h3{display:flex;justify-content:space-between;gap:16px;font-size:1.2rem}
+
+.shop .hero{background:var(--accent);color:#fff;border-radius:18px;padding:56px 40px}
+.shop .hero h1{font-stretch:75%;font-weight:850;max-width:18ch}
+.shop .hero p{color:#ffe45c}
+.basket{position:sticky;top:0;z-index:1;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;background:#ffe45c;padding:12px 18px;margin:16px 0;border-radius:var(--r)}
+.basket button{background:none;border:0;text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.grid article{background:var(--panel);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px}
+.grid h2{font-size:1.2rem}
+.grid article>div:last-child{margin-top:auto;display:flex;justify-content:space-between;align-items:center}
+.grid button{background:var(--ink);color:#fff;border:0;border-radius:var(--r);padding:9px 14px}
+
+.university .hero{border-bottom:6px solid var(--accent);margin-bottom:40px}
+.university h2{font-size:1.8rem;margin:36px 0 16px}
+.table{overflow-x:auto}
+.university table{width:100%;border-collapse:collapse;text-align:left;min-width:640px}
+.university td,.university th{padding:14px 12px;border-bottom:1px solid #1d1b3a33}
+.university thead{background:var(--panel)}
+.semesters{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;list-style-position:inside}
+.semesters li{background:var(--panel);border-top:6px solid var(--accent);padding:14px 10px;font-size:.9rem}
+
+.documents{max-width:68ch}
+.documents h1{font-size:2.4rem}
+.documents h2{margin-top:44px;border-bottom:2px solid var(--accent);padding-bottom:6px}
+.documents h3{margin:20px 0 4px;font-size:1.1rem}
+.documents p{white-space:pre-wrap}
+
+.chat-open{position:fixed;right:20px;bottom:20px;background:var(--accent);color:#fff;border:0;border-radius:99px;padding:15px 24px;font-weight:700;box-shadow:0 6px 24px #0004}
+.restaurant .chat-open,.restaurant .chat button{color:#3a1230}
+.chat{position:fixed;right:16px;bottom:16px;z-index:5;width:min(400px,calc(100vw - 32px));height:min(600px,calc(100dvh - 32px));display:flex;flex-direction:column;background:#fff;color:#17202a;border:2px solid var(--accent);border-radius:14px;overflow:hidden;box-shadow:0 12px 48px #0005}
+.chat header{display:flex;justify-content:space-between;padding:12px 16px;background:var(--ink);color:var(--bg)}
+.restaurant .chat header{background:#4d1c42;color:#fbe9e4}
+.chat header button{background:none;border:0;color:inherit;text-decoration:underline}
+.restaurant .chat header button{color:#fbe9e4}
+.chat-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;font-size:.95rem}
+.chip{text-align:left;background:#f2f3f5;border:1px solid #d5d8de;border-radius:8px;padding:8px 12px}
+.restaurant .chat button.chip{color:#17202a}
+.msg{white-space:pre-wrap;padding:10px 14px;border-radius:12px;max-width:90%;background:#f2f3f5}
+.msg.user{align-self:flex-end;background:var(--ink);color:var(--bg)}
+.restaurant .msg.user{background:#4d1c42;color:#fbe9e4}
+.msg details{margin-top:8px;font-size:.85rem}
+.msg blockquote{margin-top:8px;border-left:3px solid var(--accent);padding-left:8px}
+.chat form{display:flex;gap:8px;padding:12px;border-top:1px solid #ddd}
+.chat input{flex:1;min-width:0;border:1px solid #bbb;border-radius:8px;padding:10px}
+.chat form button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:0 16px}
+
+@media(max-width:720px){
+  .flats article{grid-template-columns:1fr}.flats svg{max-width:220px}.rent{text-align:left}
+  .semesters{grid-template-columns:1fr}
+  .shop .hero{padding:32px 22px}
+}
+
+.bookings{text-align:center;margin-top:24px}
+.bookings h2{color:var(--accent);font-weight:400;font-size:1.9rem}
+.bookings input{background:var(--panel);border:1px solid var(--accent);border-radius:8px;padding:6px 10px;color-scheme:dark;margin:12px 0}
+.bookings ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.bookings li{background:var(--panel);border-radius:8px;padding:8px 14px}
+.bookings li.full{opacity:.5}
+
+.art{display:block;width:100%;height:auto;border-radius:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split h1{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.restaurant .hero h1{color:var(--accent);font-weight:400}
+.shop .hero.split{grid-template-columns:1.1fr .9fr}
+.title{font-size:1.9rem;margin:56px 0 18px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;list-style-position:inside}
+.steps li{background:var(--panel);border-top:5px solid var(--accent);padding:16px;font-size:.95rem}
+.steps b{display:block;font-size:1.05rem;margin:4px 0}
+.dish{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.visit,.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.visit div,.perks div{background:var(--panel);border-radius:14px;padding:22px}
+.visit h2,.perks h2{font-size:1.3rem;margin-bottom:8px}
+.visit h2{color:var(--accent);font-weight:400}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}
+.fields figcaption{font-weight:700;margin-top:8px}
+@media(max-width:720px){
+  .split,.shop .hero.split,.steps,.visit,.perks,.fields{grid-template-columns:1fr}
+  .hub li a{grid-template-columns:1fr}
+  .flats .art{max-width:none}
+}
+img.photo{object-fit:cover;height:auto}
+.dish img.photo{border-radius:50%}
+
+/* detail sections */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.site main section[id],.site main [id]{scroll-margin-top:16px}
+.site nav{align-items:center;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.site nav span{flex-wrap:wrap;font-size:.95rem}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:28px 0;margin-bottom:24px;border-block:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.about p{font-size:1.1rem;max-width:52ch}
+.about dl{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.about dl div{display:flex;flex-direction:column-reverse}
+.about dd{font:700 1.9rem/1.2 var(--display),serif;color:var(--accent)}
+.about dt{font-size:.9rem}
+.more{margin-top:8px;font-size:.9rem}
+.more summary,.faq summary{cursor:pointer;font-weight:700}
+.more dl{margin-top:8px;display:grid;gap:4px}
+.more dl div{display:grid;grid-template-columns:8.5em 1fr;gap:8px}
+.more dt{opacity:.8}
+.faq details{background:var(--panel);border-radius:8px;padding:16px 20px;margin-bottom:8px}
+.faq details p{margin-top:8px;max-width:64ch}
+.contact dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.contact dt{font-weight:700}
+.contact dd{overflow-wrap:anywhere}
+.site footer{display:grid;grid-template-columns:2fr 1.4fr 1fr;gap:32px;text-align:left;padding:40px max(24px,calc(50% - 530px)) 100px;border-top:4px solid var(--accent);background:var(--panel)}
+.site footer h2{font-size:1rem;margin-bottom:8px}
+.site footer p{margin-top:6px;overflow-wrap:anywhere}
+.site footer .legal{grid-column:1/-1;opacity:.8}
+.site main{padding-bottom:64px}
+@media(max-width:720px){.about,.site footer{grid-template-columns:1fr}}
